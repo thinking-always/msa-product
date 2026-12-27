@@ -22,7 +22,7 @@ def get_product(product_id):
             return jsonify(p)
     abort(404)
 
-
+# 헬스체크용: 쿠버네티스 probe나 로드밸런서가 앱 상태를 확인할 때 호출
 @app.route("/healthz")
 def healthz():
     return "ok"
